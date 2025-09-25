@@ -1,0 +1,1 @@
+You can download the  X-IIoTID dataset datasets using the following links and place them in this folder:    https://www.kaggle.com/datasets/munaalhawawreh/xiiotid-iiot-intrusion-dataset
