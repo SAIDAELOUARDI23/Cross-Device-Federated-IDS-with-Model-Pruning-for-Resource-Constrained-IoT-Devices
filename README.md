@@ -1,6 +1,6 @@
 # Cross-Device-Federated-Intrusion-Detection-with-Model-Pruning-for-Resource-Constrained-IoT-Devices
 This repository implements a lightweight FL framework for IDSs in IoT environments. It integrates model weight pruning, making it suitable for resource-constrained devices
-# Overview
+# 🔎 Overview
 In sensitive IoT domains such as smart homes and industrial infrastructures, maintaining data privacy and system security is essential. Traditional machine learning–based intrusion detection systems (IDS) rely on centralized training with large datasets, which is often restricted due to privacy concerns.
 FL provides a decentralized solution, allowing multiple devices or organizations to collaboratively train a global IDS model without sharing raw data. Instead, only model updates are exchanged, preserving data privacy.
 However, FL in IoT settings faces two major challenges:
@@ -14,7 +14,7 @@ Extensive experiments on three modern IoT intrusion detection datasets show that
 ## 📂 Project Structure
 ```
 Federated-Learning-System/
-├──  **Client** /
+├── Client/
 │ └── Client.py # Client-side implementation
 │
 ├── DRL/
