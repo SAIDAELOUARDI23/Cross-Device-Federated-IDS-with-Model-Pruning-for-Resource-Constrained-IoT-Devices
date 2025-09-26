@@ -6,16 +6,16 @@ FL provides a decentralized solution, allowing multiple devices or organizations
 
 However, FL in IoT settings faces two major challenges:
 
-Data heterogeneity (non-IID data): Clients may experience different attack patterns, which degrades global model performance.
+- Data heterogeneity (non-IID data): Clients may experience different attack patterns, which degrades global model performance.
 
-Resource constraints: FL training is computationally and communicatively intensive for low-power IoT devices.
+- Resource constraints: FL training is computationally and communicatively intensive for low-power IoT devices.
 
 This work addresses these challenges by:
 
-Incorporating model pruning during training to reduce model size and computational cost.
+- Incorporating model pruning during training to reduce model size and computational cost.
 
-Designing a custom aggregation method to handle non-IID data more effectively.
+- Designing a custom aggregation method to handle non-IID data more effectively.
 
-Improving energy efficiency during inference on resource-constrained IoT devices.
+- Improving energy efficiency during inference on resource-constrained IoT devices.
 
 Extensive experiments on three modern IoT intrusion detection datasets show that this framework achieves high detection accuracy while significantly improving energy efficiency.
