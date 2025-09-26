@@ -14,7 +14,7 @@ Extensive experiments on three modern IoT intrusion detection datasets show that
 ## 📂 Project Structure
 ```
 Federated-Learning-System/
-├── Client/
+├── **Client**/
 │ └── Client.py # Client-side implementation
 │
 ├── DRL/
