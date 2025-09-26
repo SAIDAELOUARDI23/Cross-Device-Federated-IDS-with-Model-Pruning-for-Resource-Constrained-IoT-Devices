@@ -12,6 +12,7 @@ This work addresses these challenges by:
 - Improving energy efficiency during inference on resource-constrained IoT devices.
 Extensive experiments on three modern IoT intrusion detection datasets show that this framework achieves high detection accuracy while significantly improving energy efficiency.
 ## 📂 Project Structure
+```
 Federated-Learning-System/
 ├── Client/
 │ └── Client.py # Client-side implementation
@@ -49,3 +50,4 @@ Federated-Learning-System/
 │ └── server.py # Server-side implementation
 │
 └── README.md # Project documentation
+
