@@ -21,18 +21,18 @@ Federated-Learning-System/
 │
 ├── Data/                         # (CSV data files removed for size)
 │
-├── IID/
-│   ├── X-IIoTID/FL.ipynb         # FL on X-IIoTID dataset (IID setting)
-│   ├── Ton_Iot/FL.ipynb          # FL on TON_IoT dataset (IID setting)
-│   └── IDSIoT2024/FL.ipynb       # FL on IDSIoT2024 dataset (IID setting)
+├── IID/                          # Experiments in IID setting
+│   ├── X-IIoTID/FL.ipynb         # FL on X-IIoTID dataset (IID)
+│   ├── Ton_Iot/FL.ipynb          # FL on TON_IoT dataset (IID)
+│   └── IDSIoT2024/FL.ipynb       # FL on IDSIoT2024 dataset (IID)
 │
-├── NON_IID/
-│   ├── X-IIoTID/FL.ipynb         # FL on X-IIoTID dataset (Non-IID setting)
-│   ├── Ton_Iot/FL.ipynb          # FL on TON_IoT dataset (Non-IID setting)
-│   └── IDSIoT2024/FL.ipynb       # FL on IDSIoT2024 dataset (Non-IID setting)
+├── NON_IID/                      # Experiments in Non-IID setting
+│   ├── X-IIoTID/FL.ipynb
+│   ├── Ton_Iot/FL.ipynb
+│   └── IDSIoT2024/FL.ipynb
 │
-├── NON_IID2/
-│   ├── X-IIoTID/FL.ipynb         # Alternative FL experiments (Non-IID2)
+├── NON_IID2/                     # Alternative Non-IID experiments
+│   ├── X-IIoTID/FL.ipynb
 │   ├── Ton_Iot/FL.ipynb
 │   └── IDSIoT2024/FL.ipynb
 │
@@ -49,5 +49,3 @@ Federated-Learning-System/
 │   └── server.py                 # Server-side implementation
 │
 └── README.md                     # Project documentation
-
-
