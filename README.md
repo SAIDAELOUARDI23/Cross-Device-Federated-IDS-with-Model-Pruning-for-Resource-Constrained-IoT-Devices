@@ -11,41 +11,41 @@ This work addresses these challenges by:
 - Designing a custom aggregation method to handle non-IID data more effectively.
 - Improving energy efficiency during inference on resource-constrained IoT devices.
 Extensive experiments on three modern IoT intrusion detection datasets show that this framework achieves high detection accuracy while significantly improving energy efficiency.
-# Project Structure
+## 📂 Project Structure
 Federated-Learning-System/
 ├── Client/
-│   └── Client.py                # Client-side implementation
+│ └── Client.py # Client-side implementation
 │
 ├── DRL/
-│   └── DRL.ipynb                 # Deep Reinforcement Learning experiments
+│ └── DRL.ipynb # Deep Reinforcement Learning experiments
 │
-├── Data/                         # (CSV data files removed for size)
+├── Data/ # (CSV data files removed for size)
 │
-├── IID/                          # Experiments in IID setting
-│   ├── X-IIoTID/FL.ipynb         # FL on X-IIoTID dataset (IID)
-│   ├── Ton_Iot/FL.ipynb          # FL on TON_IoT dataset (IID)
-│   └── IDSIoT2024/FL.ipynb       # FL on IDSIoT2024 dataset (IID)
+├── IID/ # Experiments in IID setting
+│ ├── X-IIoTID/FL.ipynb # FL on X-IIoTID dataset (IID)
+│ ├── Ton_Iot/FL.ipynb # FL on TON_IoT dataset (IID)
+│ └── IDSIoT2024/FL.ipynb # FL on IDSIoT2024 dataset (IID)
 │
-├── NON_IID/                      # Experiments in Non-IID setting
-│   ├── X-IIoTID/FL.ipynb
-│   ├── Ton_Iot/FL.ipynb
-│   └── IDSIoT2024/FL.ipynb
+├── NON_IID/ # Experiments in Non-IID setting
+│ ├── X-IIoTID/FL.ipynb
+│ ├── Ton_Iot/FL.ipynb
+│ └── IDSIoT2024/FL.ipynb
 │
-├── NON_IID2/                     # Alternative Non-IID experiments
-│   ├── X-IIoTID/FL.ipynb
-│   ├── Ton_Iot/FL.ipynb
-│   └── IDSIoT2024/FL.ipynb
+├── NON_IID2/ # Alternative Non-IID experiments
+│ ├── X-IIoTID/FL.ipynb
+│ ├── Ton_Iot/FL.ipynb
+│ └── IDSIoT2024/FL.ipynb
 │
 ├── Pruning/
-│   └── Pruning.py                # Model pruning strategies
+│ └── Pruning.py # Model pruning strategies
 │
 ├── Model/
-│   └── Model.py                  # Model architectures
+│ └── Model.py # Model architectures
 │
 ├── Utils/
-│   └── Utils.py                  # Utility functions
+│ └── Utils.py # Utility functions
 │
 ├── server/
-│   └── server.py                 # Server-side implementation
+│ └── server.py # Server-side implementation
 │
-└── README.md                     # Project documentation
+└── README.md # Project documentation
