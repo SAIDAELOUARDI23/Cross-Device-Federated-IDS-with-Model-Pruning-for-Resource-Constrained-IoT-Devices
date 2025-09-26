@@ -12,4 +12,42 @@ This work addresses these challenges by:
 - Improving energy efficiency during inference on resource-constrained IoT devices.
 Extensive experiments on three modern IoT intrusion detection datasets show that this framework achieves high detection accuracy while significantly improving energy efficiency.
 # Project Structure
+Federated-Learning-System/
+├── Client/
+│   └── Client.py                # Client-side implementation
+│
+├── DRL/
+│   └── DRL.ipynb                 # Deep Reinforcement Learning experiments
+│
+├── Data/                         # (CSV data files removed for size)
+│
+├── IID/
+│   ├── X-IIoTID/FL.ipynb         # FL on X-IIoTID dataset (IID setting)
+│   ├── Ton_Iot/FL.ipynb          # FL on TON_IoT dataset (IID setting)
+│   └── IDSIoT2024/FL.ipynb       # FL on IDSIoT2024 dataset (IID setting)
+│
+├── NON_IID/
+│   ├── X-IIoTID/FL.ipynb         # FL on X-IIoTID dataset (Non-IID setting)
+│   ├── Ton_Iot/FL.ipynb          # FL on TON_IoT dataset (Non-IID setting)
+│   └── IDSIoT2024/FL.ipynb       # FL on IDSIoT2024 dataset (Non-IID setting)
+│
+├── NON_IID2/
+│   ├── X-IIoTID/FL.ipynb         # Alternative FL experiments (Non-IID2)
+│   ├── Ton_Iot/FL.ipynb
+│   └── IDSIoT2024/FL.ipynb
+│
+├── Pruning/
+│   └── Pruning.py                # Model pruning strategies
+│
+├── Model/
+│   └── Model.py                  # Model architectures
+│
+├── Utils/
+│   └── Utils.py                  # Utility functions
+│
+├── server/
+│   └── server.py                 # Server-side implementation
+│
+└── README.md                     # Project documentation
+
 
