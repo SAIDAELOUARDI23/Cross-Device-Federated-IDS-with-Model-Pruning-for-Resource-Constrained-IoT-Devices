@@ -26,11 +26,7 @@ Federated-Learning-System/
 │ ├── X-IIoTID/FL.ipynb # FL on X-IIoTID dataset (IID)
 │ ├── Ton_Iot/FL.ipynb # FL on TON_IoT dataset (IID)
 │ └── IDSIoT2024/FL.ipynb # FL on IDSIoT2024 dataset (IID)
-│
-├── NON_IID/ # Experiments in Non-IID setting
-│ ├── X-IIoTID/FL.ipynb
-│ ├── Ton_Iot/FL.ipynb
-│ └── IDSIoT2024/FL.ipynb
+
 │
 ├── NON_IID2/ # Alternative Non-IID experiments
 │ ├── X-IIoTID/FL.ipynb
@@ -53,6 +49,7 @@ Federated-Learning-System/
 ```
 # 🛠️ Usage
 ```
-Before running the code, install all required libraries using:
+1. Before running the code, install all required libraries using:
 pip install -r requirements.txt
 ```
+2.Navigate to the relevant folder (IID/, NON_IID2/, and  DRL/) and run the notebooks to reproduce the experiments and obtain the results.
