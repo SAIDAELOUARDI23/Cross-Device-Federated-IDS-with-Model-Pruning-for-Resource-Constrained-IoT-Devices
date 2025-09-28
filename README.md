@@ -52,5 +52,7 @@ Federated-Learning-System/
 └── README.md # Project documentation
 ```
 # 🛠️ Usage
+```
 Before running the code, install all required libraries using:
 pip install -r requirements.txt
+```
