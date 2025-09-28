@@ -14,38 +14,62 @@ Extensive experiments on three modern IoT intrusion detection datasets show that
 ## 📂 Project Structure
 ```
 Federated-Learning-System/
+
+Federated-Learning-System/
 ├── Client/
-│ └── Client.py # Client-side implementation
+│   └── Client.py
 │
 ├── DRL/
-│ └── DRL.ipynb # Deep Reinforcement Learning experiments
+│   └── DRL.ipynb
 │
-├── Data/ # (CSV data files removed for size)
+├── Data/
+│   ├── X-IIoTID/
+│   │   └── X-IIoTID dataset.csv
+│   ├── Ton_Iot/
+│   │   ├── train_data.csv
+│   │   ├── test_data.csv
+│   │   └── train_test_network.csv
+│   └── IDSIoT2024/
+│       └── Preprocessed Balanced dataset.csv
 │
-├── IID/ # Experiments in IID setting
-│ ├── X-IIoTID/FL.ipynb # FL on X-IIoTID dataset (IID)
-│ ├── Ton_Iot/FL.ipynb # FL on TON_IoT dataset (IID)
-│ └── IDSIoT2024/FL.ipynb # FL on IDSIoT2024 dataset (IID)
-
+├── IID/
+│   ├── X-IIoTID/
+│   │   └── FL.ipynb
+│   ├── Ton_Iot/
+│   │   └── FL.ipynb
+│   └── IDSIoT2024/
+│       └── FL.ipynb
 │
-├── NON_IID2/ # Alternative Non-IID experiments
-│ ├── X-IIoTID/FL.ipynb
-│ ├── Ton_Iot/FL.ipynb
-│ └── IDSIoT2024/FL.ipynb
+├── NON_IID/
+│   ├── X-IIoTID/
+│   │   └── FL.ipynb
+│   ├── Ton_Iot/
+│   │   └── FL.ipynb
+│   └── IDSIoT2024/
+│       └── FL.ipynb
+│
+├── NON_IID2/
+│   ├── X-IIoTID/
+│   │   └── FL.ipynb
+│   ├── Ton_Iot/
+│   │   └── FL.ipynb
+│   └── IDSIoT2024/
+│       └── FL.ipynb
 │
 ├── Pruning/
-│ └── Pruning.py # Model pruning strategies
+│   └── Pruning.py
 │
 ├── Model/
-│ └── Model.py # Model architectures
+│   └── Model.py
 │
 ├── Utils/
-│ └── Utils.py # Utility functions
+│   └── Utils.py
 │
 ├── server/
-│ └── server.py # Server-side implementation
+│   └── server.py
 │
-└── README.md # Project documentation
+└── README.md
+
 ```
 ## 🛠️ Usage
 ```
