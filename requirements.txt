@@ -1,0 +1,10 @@
+# Required Python libraries for running the project
+numpy==1.26.4
+pandas==2.2.3
+cudf==24.08.03       # GPU required
+cupy==13.3.0         # GPU required
+scikit-learn==1.6.1
+cuml==24.08.00       # GPU required
+torch==2.5.1+cu124   # PyTorch with CUDA support
+matplotlib==3.9.2
+seaborn==0.13.2
