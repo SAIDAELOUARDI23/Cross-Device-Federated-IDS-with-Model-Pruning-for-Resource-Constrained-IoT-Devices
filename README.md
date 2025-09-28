@@ -26,8 +26,6 @@ Federated-Learning-System/
 │   ├── X-IIoTID/
 │   │   └── X-IIoTID dataset.csv
 │   ├── Ton_Iot/
-│   │   ├── train_data.csv
-│   │   ├── test_data.csv
 │   │   └── train_test_network.csv
 │   └── IDSIoT2024/
 │       └── Preprocessed Balanced dataset.csv
