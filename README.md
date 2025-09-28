@@ -58,3 +58,7 @@ pip install -r requirements.txt
 
 ```
 ## 📊 Datasets
+Place your CSV datasets inside the Data/ folder. You can download them from:
+- X-IIoTID :
+- IDSIoT2024 :
+- Ton_Iot :
