@@ -47,12 +47,14 @@ Federated-Learning-System/
 │
 └── README.md # Project documentation
 ```
-# 🛠️ Usage
+## 🛠️ Usage
 ```
 1. Before running the code, install all required libraries using:
 pip install -r requirements.txt
 ```
 
-```2.Navigate to the relevant folder (IID/, NON_IID2/, and  DRL/) and run the notebooks to reproduce the experiments and obtain the results.
 ```
-# 📊 Datasets
+2. Navigate to the relevant folder (IID/, NON_IID2/, and  DRL/) and run the notebooks to reproduce the experiments and obtain the results.
+
+```
+## 📊 Datasets
