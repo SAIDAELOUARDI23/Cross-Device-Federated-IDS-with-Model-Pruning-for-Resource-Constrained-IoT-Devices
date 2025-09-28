@@ -60,5 +60,7 @@ pip install -r requirements.txt
 ## 📊 Datasets
 Place your CSV datasets inside the Data/ folder. You can download them from:
 - X-IIoTID :
-- IDSIoT2024 :
+- IDSIoT2024 :You can download the idsiot2024 datasets  ( Preprocessed Balanced dataset.csv)   using the following links and place them in this folder:
+https://ieee-dataport.org/documents/real-time-dataset-idsiot2024
+  
 - Ton_Iot :
