@@ -38,14 +38,6 @@ Federated-Learning-System/
 │   └── IDSIoT2024/
 │       └── FL.ipynb
 │
-├── NON_IID/
-│   ├── X-IIoTID/
-│   │   └── FL.ipynb
-│   ├── Ton_Iot/
-│   │   └── FL.ipynb
-│   └── IDSIoT2024/
-│       └── FL.ipynb
-│
 ├── NON_IID2/
 │   ├── X-IIoTID/
 │   │   └── FL.ipynb
@@ -80,10 +72,9 @@ pip install -r requirements.txt
 
 ```
 ## 📊 Datasets
-Place your CSV datasets inside the Data/ folder. You can download them from:
-- X-IIoTID :  You can download the  X-IIoTID dataset datasets using the following links and place them in this folder:    https://www.kaggle.com/datasets/munaalhawawreh/xiiotid-iiot-intrusion-dataset
+Place your CSV datasets inside the Data/ folder. You can download them from the following sources:
+- X-IIoTID:  Download from https://www.kaggle.com/datasets/munaalhawawreh/xiiotid-iiot-intrusion-dataset and place as Data/X-IIoTID/X-IIoTID_dataset.csv. 
 - 
-- IDSIoT2024 :You can download the idsiot2024 datasets  ( Preprocessed Balanced dataset.csv)   using the following links and place them in this folder:
-https://ieee-dataport.org/documents/real-time-dataset-idsiot2024
+- IDSIoT2024 :Download from  https://ieee-dataport.org/documents/real-time-dataset-idsiot2024 ( Preprocessed Balanced dataset.csv)   and place as Data/IDSIoT2024/Preprocessed_Balanced_dataset.csv.
   
-- Ton_Iot :
+- Ton_Iot : Already placed as Data/Ton_IoT/train_test_network.csv
